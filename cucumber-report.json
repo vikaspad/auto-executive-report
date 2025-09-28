@@ -1,0 +1,1479 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-25T01:15:11.592Z",
+        "line": 3,
+        "name": "Successful login",
+        "description": "",
+        "id": "login;successful-login",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2006900,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "a user \"admin\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"admin\"",
+                  "offset": 7
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.a_user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "a password \"admin123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"admin123\"",
+                  "offset": 11
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.a_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1003900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "the user attempts to login",
+            "match": {
+              "location": "com.cognidash.bdd.steps.LoginSteps.attempt()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 996600,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "login should be \"successful\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"successful\"",
+                  "offset": 16
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.login_should_be(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-25T01:15:11.623Z",
+        "line": 9,
+        "name": "Failed login",
+        "description": "",
+        "id": "login;failed-login",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "a user \"bob\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"bob\"",
+                  "offset": 7
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.a_user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "a password \"badpass\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"badpass\"",
+                  "offset": 11
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.a_password(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "the user attempts to login",
+            "match": {
+              "location": "com.cognidash.bdd.steps.LoginSteps.attempt()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "login should be \"failed\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"failed\"",
+                  "offset": 16
+                }
+              ],
+              "location": "com.cognidash.bdd.steps.LoginSteps.login_should_be(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Login",
+    "description": "",
+    "id": "login",
+    "keyword": "Feature",
+    "uri": "classpath:features/login.feature",
+    "tags": []
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Successful card payment",
+        "description": "",
+        "id": "payments;successful-card-payment",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 800000
+            },
+            "line": 0,
+            "name": "a user \"alice\"",
+            "match": {
+              "location": "com.payments.steps.AuthSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 600000
+            },
+            "line": 0,
+            "name": "a valid card \"4111111111111111\"",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.card(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 900000
+            },
+            "line": 0,
+            "name": "the user submits a payment of $49.99",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.submit()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 700000
+            },
+            "line": 0,
+            "name": "payment status should be \"APPROVED\"",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.status(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke"
+          },
+          {
+            "name": "@payments"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Payment declined - insufficient funds",
+        "description": "",
+        "id": "payments;payment-declined---insufficient-funds",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 500000
+            },
+            "line": 0,
+            "name": "a user \"bob\"",
+            "match": {
+              "location": "com.payments.steps.AuthSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 600000
+            },
+            "line": 0,
+            "name": "a card with low balance \"4000000000000002\"",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.card(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 700000
+            },
+            "line": 0,
+            "name": "the user submits a payment of $999.99",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.submit()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 400000,
+              "error_message": "AssertionError: expected DECLINED but was PENDING"
+            },
+            "line": 0,
+            "name": "payment status should be \"DECLINED\"",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.status(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          },
+          {
+            "name": "@payments"
+          },
+          {
+            "name": "@bug"
+          },
+          {
+            "name": "@rootCause:BusinessRuleMismatch"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Payment gateway timeout - retry succeeds",
+        "description": "",
+        "id": "payments;payment-gateway-timeout---retry-succeeds",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 400000
+            },
+            "line": 0,
+            "name": "a user \"eve\"",
+            "match": {
+              "location": "com.payments.steps.AuthSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "the gateway is slow",
+            "match": {
+              "location": "com.payments.steps.EnvSteps.slow()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 300000,
+              "error_message": "java.net.SocketTimeoutException: Read timed out"
+            },
+            "line": 0,
+            "name": "the user submits a payment of $10.00",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.submit()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 500000
+            },
+            "line": 0,
+            "name": "the system retries payment",
+            "match": {
+              "location": "com.payments.steps.RetrySteps.retry()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 400000
+            },
+            "line": 0,
+            "name": "payment status should be \"APPROVED\"",
+            "match": {
+              "location": "com.payments.steps.PaymentSteps.status(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@payments"
+          },
+          {
+            "name": "@flaky"
+          },
+          {
+            "name": "@rootCause:TransientInfra"
+          }
+        ]
+      }
+    ],
+    "name": "Payments",
+    "description": "",
+    "id": "payments",
+    "keyword": "Feature",
+    "uri": "classpath:features/payments.feature",
+    "tags": [
+      {
+        "name": "@payments"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Create order",
+        "description": "",
+        "id": "orders;create-order",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 400000
+            },
+            "line": 0,
+            "name": "a user \"admin\"",
+            "match": {
+              "location": "com.orders.steps.UserSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 400000
+            },
+            "line": 0,
+            "name": "the catalog has item SKU-123",
+            "match": {
+              "location": "com.orders.steps.CatalogSteps.item(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 450000
+            },
+            "line": 0,
+            "name": "the user creates an order for SKU-123",
+            "match": {
+              "location": "com.orders.steps.OrderSteps.create()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 350000
+            },
+            "line": 0,
+            "name": "order status should be \"CREATED\"",
+            "match": {
+              "location": "com.orders.steps.OrderSteps.status(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke"
+          },
+          {
+            "name": "@orders"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Cancel order - permission denied",
+        "description": "",
+        "id": "orders;cancel-order---permission-denied",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "a user \"guest\"",
+            "match": {
+              "location": "com.orders.steps.UserSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "an order exists with id 1001",
+            "match": {
+              "location": "com.orders.steps.OrderSteps.exists(int)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 300000,
+              "error_message": "org.springframework.security.access.AccessDeniedException: ROLE_USER required"
+            },
+            "line": 0,
+            "name": "the user cancels the order",
+            "match": {
+              "location": "com.orders.steps.OrderSteps.cancel()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@security"
+          },
+          {
+            "name": "@orders"
+          },
+          {
+            "name": "@rootCause:Authorization"
+          }
+        ]
+      }
+    ],
+    "name": "Orders",
+    "description": "",
+    "id": "orders",
+    "keyword": "Feature",
+    "uri": "classpath:features/orders.feature",
+    "tags": [
+      {
+        "name": "@orders"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Search returns results",
+        "description": "",
+        "id": "search;search-returns-results",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "a user \"carol\"",
+            "match": {
+              "location": "com.search.steps.UserSteps.user(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 350000
+            },
+            "line": 0,
+            "name": "the user searches for \"laptop\"",
+            "match": {
+              "location": "com.search.steps.SearchSteps.query(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "results should contain SKU-123",
+            "match": {
+              "location": "com.search.steps.SearchSteps.contains(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke"
+          },
+          {
+            "name": "@search"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Search index out-of-sync",
+        "description": "",
+        "id": "search;search-index-out-of-sync",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "a new product \"SKU-999\" is added",
+            "match": {
+              "location": "com.search.steps.DataSteps.add(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 250000,
+              "error_message": "AssertionError: expected results to include SKU-999 but was []"
+            },
+            "line": 0,
+            "name": "the user searches for \"SKU-999\"",
+            "match": {
+              "location": "com.search.steps.SearchSteps.query(java.lang.String)"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          },
+          {
+            "name": "@search"
+          },
+          {
+            "name": "@rootCause:DataSyncLag"
+          }
+        ]
+      }
+    ],
+    "name": "Search",
+    "description": "",
+    "id": "search",
+    "keyword": "Feature",
+    "uri": "classpath:features/search.feature",
+    "tags": [
+      {
+        "name": "@search"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Update profile - happy path",
+        "description": "",
+        "id": "profile;update-profile---happy-path",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "a user \"dave\" is logged in",
+            "match": {
+              "location": "com.profile.steps.UserSteps.loggedIn(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 320000
+            },
+            "line": 0,
+            "name": "the user updates email to \"dave@example.com\"",
+            "match": {
+              "location": "com.profile.steps.ProfileSteps.updateEmail(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "profile save should succeed",
+            "match": {
+              "location": "com.profile.steps.ProfileSteps.save()"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@users"
+          },
+          {
+            "name": "@profile"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Update profile - invalid email",
+        "description": "",
+        "id": "profile;update-profile---invalid-email",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "a user \"dave\" is logged in",
+            "match": {
+              "location": "com.profile.steps.UserSteps.loggedIn(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 280000
+            },
+            "line": 0,
+            "name": "the user updates email to \"not-an-email\"",
+            "match": {
+              "location": "com.profile.steps.ProfileSteps.updateEmail(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 250000,
+              "error_message": "javax.validation.ConstraintViolationException: email must be a well-formed email address"
+            },
+            "line": 0,
+            "name": "profile save should fail",
+            "match": {
+              "location": "com.profile.steps.ProfileSteps.save()"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@users"
+          },
+          {
+            "name": "@profile"
+          },
+          {
+            "name": "@rootCause:Validation"
+          }
+        ]
+      }
+    ],
+    "name": "User Profile",
+    "description": "",
+    "id": "user-profile",
+    "keyword": "Feature",
+    "uri": "classpath:features/profile.feature",
+    "tags": [
+      {
+        "name": "@users"
+      },
+      {
+        "name": "@profile"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Generate executive report",
+        "description": "",
+        "id": "reports;generate-executive-report",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 400000
+            },
+            "line": 0,
+            "name": "a dataset of 5000 transactions exists",
+            "match": {
+              "location": "com.reports.steps.DataSteps.dataset(int)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 500000
+            },
+            "line": 0,
+            "name": "the user generates executive report",
+            "match": {
+              "location": "com.reports.steps.ReportSteps.generate()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "report should contain revenue summary",
+            "match": {
+              "location": "com.reports.steps.ReportSteps.contains(java.lang.String)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@reports"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Report job fails due to DB timeout",
+        "description": "",
+        "id": "reports;report-job-fails-due-to-db-timeout",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 450000
+            },
+            "line": 0,
+            "name": "a dataset of 100000 transactions exists",
+            "match": {
+              "location": "com.reports.steps.DataSteps.dataset(int)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 250000,
+              "error_message": "org.postgresql.util.PSQLException: Connection timed out"
+            },
+            "line": 0,
+            "name": "the user generates executive report",
+            "match": {
+              "location": "com.reports.steps.ReportSteps.generate()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@reports"
+          },
+          {
+            "name": "@db"
+          },
+          {
+            "name": "@rootCause:DatabaseTimeout"
+          }
+        ]
+      }
+    ],
+    "name": "Reporting",
+    "description": "",
+    "id": "reporting",
+    "keyword": "Feature",
+    "uri": "classpath:features/reports.feature",
+    "tags": [
+      {
+        "name": "@reports"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Email sent on password reset",
+        "description": "",
+        "id": "notifications;email-sent-on-password-reset",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 350000
+            },
+            "line": 0,
+            "name": "a user \"mike\" requests password reset",
+            "match": {
+              "location": "com.notifications.steps.UserSteps.reset(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "email should be sent",
+            "match": {
+              "location": "com.notifications.steps.EmailSteps.sent()"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@notifications"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "SMS provider outage - alert",
+        "description": "",
+        "id": "notifications;sms-provider-outage---alert",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 320000
+            },
+            "line": 0,
+            "name": "a user \"mike\" enables SMS 2FA",
+            "match": {
+              "location": "com.notifications.steps.UserSteps.enable2fa(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 280000
+            },
+            "line": 0,
+            "name": "SMS provider is down",
+            "match": {
+              "location": "com.notifications.steps.EnvSteps.providerDown()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 260000
+            },
+            "line": 0,
+            "name": "system should raise an alert",
+            "match": {
+              "location": "com.notifications.steps.AlertSteps.raise()"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@notifications"
+          },
+          {
+            "name": "@dependency"
+          },
+          {
+            "name": "@rootCause:ThirdPartyOutage"
+          }
+        ]
+      }
+    ],
+    "name": "Notifications",
+    "description": "",
+    "id": "notifications",
+    "keyword": "Feature",
+    "uri": "classpath:features/notifications.feature",
+    "tags": [
+      {
+        "name": "@notifications"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Reserve stock",
+        "description": "",
+        "id": "inventory;reserve-stock",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "warehouse has 10 units of SKU-123",
+            "match": {
+              "location": "com.inventory.steps.WarehouseSteps.stock(java.lang.String,int)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "order 5 units of SKU-123",
+            "match": {
+              "location": "com.inventory.steps.InventorySteps.order(java.lang.String,int)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "remaining stock should be 5",
+            "match": {
+              "location": "com.inventory.steps.InventorySteps.remaining(int)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@inventory"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Over-reserve triggers warning",
+        "description": "",
+        "id": "inventory;over-reserve-triggers-warning",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "warehouse has 3 units of SKU-555",
+            "match": {
+              "location": "com.inventory.steps.WarehouseSteps.stock(java.lang.String,int)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "order 5 units of SKU-555",
+            "match": {
+              "location": "com.inventory.steps.InventorySteps.order(java.lang.String,int)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 250000
+            },
+            "line": 0,
+            "name": "system should warn low stock",
+            "match": {
+              "location": "com.inventory.steps.InventorySteps.warn()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 250000
+            },
+            "line": 0,
+            "name": "reservation should fail gracefully",
+            "match": {
+              "location": "com.inventory.steps.InventorySteps.fail()"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@inventory"
+          },
+          {
+            "name": "@edgecase"
+          }
+        ]
+      }
+    ],
+    "name": "Inventory",
+    "description": "",
+    "id": "inventory",
+    "keyword": "Feature",
+    "uri": "classpath:features/inventory.feature",
+    "tags": [
+      {
+        "name": "@inventory"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Create user - missing role",
+        "description": "",
+        "id": "admin;create-user---missing-role",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "an admin \"root\" is logged in",
+            "match": {
+              "location": "com.admin.steps.AuthSteps.admin(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "the admin creates user \"qa1\"",
+            "match": {
+              "location": "com.admin.steps.UserSteps.create(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 250000,
+              "error_message": "NullPointerException: role must not be null"
+            },
+            "line": 0,
+            "name": "the admin saves user without a role",
+            "match": {
+              "location": "com.admin.steps.UserSteps.save()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@admin"
+          },
+          {
+            "name": "@rootCause:NullPointer"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Update system configuration",
+        "description": "",
+        "id": "admin;update-system-configuration",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "an admin \"root\" is logged in",
+            "match": {
+              "location": "com.admin.steps.AuthSteps.admin(java.lang.String)"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 260000
+            },
+            "line": 0,
+            "name": "the admin toggles maintenance mode",
+            "match": {
+              "location": "com.admin.steps.ConfigSteps.toggle()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 260000
+            },
+            "line": 0,
+            "name": "the system should enter maintenance mode",
+            "match": {
+              "location": "com.admin.steps.ConfigSteps.assertOn()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@admin"
+          },
+          {
+            "name": "@config"
+          }
+        ]
+      }
+    ],
+    "name": "Admin",
+    "description": "",
+    "id": "admin",
+    "keyword": "Feature",
+    "uri": "classpath:features/admin.feature",
+    "tags": [
+      {
+        "name": "@admin"
+      },
+      {
+        "name": "@config"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Rate limiting enforced",
+        "description": "",
+        "id": "api;rate-limiting-enforced",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "client sends 101 requests in 1 minute",
+            "match": {
+              "location": "com.api.steps.ClientSteps.burst()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "the API should respond with 429",
+            "match": {
+              "location": "com.api.steps.AssertSteps.status(int)"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api"
+          },
+          {
+            "name": "@security"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Invalid auth token",
+        "description": "",
+        "id": "api;invalid-auth-token",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 280000
+            },
+            "line": 0,
+            "name": "client uses an invalid token",
+            "match": {
+              "location": "com.api.steps.AuthSteps.invalid()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 260000
+            },
+            "line": 0,
+            "name": "the API should respond with 401",
+            "match": {
+              "location": "com.api.steps.AssertSteps.status(int)"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api"
+          },
+          {
+            "name": "@security"
+          }
+        ]
+      }
+    ],
+    "name": "Public API",
+    "description": "",
+    "id": "public-api",
+    "keyword": "Feature",
+    "uri": "classpath:features/api.feature",
+    "tags": [
+      {
+        "name": "@api"
+      }
+    ]
+  },
+  {
+    "elements": [
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Homepage loads under 2s",
+        "description": "",
+        "id": "performance;homepage-loads-under-2s",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "user navigates to homepage",
+            "match": {
+              "location": "com.perf.steps.NavSteps.home()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "page load time should be < 2000ms",
+            "match": {
+              "location": "com.perf.steps.AssertSteps.loadtime(int)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@performance"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-26T00:57:52.676Z",
+        "line": 1,
+        "name": "Search endpoint p95 regressed",
+        "description": "",
+        "id": "performance;search-endpoint-p95-regressed",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 300000
+            },
+            "line": 0,
+            "name": "run load test for \"/search\"",
+            "match": {
+              "location": "com.perf.steps.LoadSteps.run(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 300000,
+              "error_message": "AssertionError: expected <120 but was 187"
+            },
+            "line": 0,
+            "name": "p95 should be < 120ms",
+            "match": {
+              "location": "com.perf.steps.AssertSteps.p95(int)"
+            },
+            "keyword": "When "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@performance"
+          },
+          {
+            "name": "@rootCause:IndexInefficientQuery"
+          }
+        ]
+      }
+    ],
+    "name": "Performance",
+    "description": "",
+    "id": "performance",
+    "keyword": "Feature",
+    "uri": "classpath:features/performance.feature",
+    "tags": [
+      {
+        "name": "@performance"
+      }
+    ]
+  }
+]

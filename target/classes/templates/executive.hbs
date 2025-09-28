@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Executive Test Report</title>
+  <style>
+    body { font-family: Inter, Arial, sans-serif; margin: 0; padding: 0; background: #0f172a; color: #e2e8f0; }
+    header { padding: 24px; background: linear-gradient(90deg,#1e293b,#0ea5e9); }
+    h1 { margin: 0; font-size: 28px; }
+    .container { padding: 24px; }
+    .card { background: #111827; border: 1px solid #334155; border-radius: 16px; padding: 20px; margin-bottom: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(280px,1fr)); gap: 16px; }
+    .kpi { font-size: 32px; font-weight: 700; }
+    .muted { color: #94a3b8; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px; border-bottom: 1px solid #283446; text-align: left; }
+    th { color: #93c5fd; }
+    .tag { display: inline-block; padding: 4px 8px; background: #0ea5e9; color: #00111f; border-radius: 999px; margin: 2px 6px 2px 0; font-weight: 700; }
+    .chip { display:inline-block; padding: 3px 8px; background:#1f2937; border:1px solid #334155; border-radius:999px; margin:2px 6px 2px 0; }
+    .ok { color:#34d399; } .bad { color:#f87171; }
+    footer { text-align:center; padding: 24px; color:#64748b; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Executive Test Report</h1>
+  <div class="muted">Generated at {{generatedAt}}</div>
+</header>
+<div class="container">
+
+  <div class="grid">
+    <div class="card">
+      <div class="muted">Total Scenarios</div>
+      <div class="kpi">{{totalScenarios}}</div>
+    </div>
+    <div class="card">
+      <div class="muted">Total Failed</div>
+      <div class="kpi bad">{{totalFailed}}</div>
+    </div>
+    <div class="card">
+      <div class="muted">Overall Failure Rate</div>
+      <div class="kpi">{{overallFailureRate}}</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1) Test Coverage Highlights</h2>
+    <table>
+      <thead><tr><th>Component</th><th>Scenarios</th><th>% of Total</th></tr></thead>
+      <tbody>
+      {{#each coverage}}
+      <tr><td>{{component}}</td><td>{{scenarios}}</td><td>{{percentOfTotal}}</td></tr>
+      {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>2) Defect Density / Clusters</h2>
+    <table>
+      <thead><tr><th>Component</th><th>Failed</th><th>Failure Rate</th></tr></thead>
+      <tbody>
+      {{#each defectDensity}}
+      <tr><td>{{component}}</td><td class="{{#if failed}}bad{{else}}ok{{/if}}">{{failed}}</td><td>{{failureRate}}</td></tr>
+      {{/each}}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>3) Areas of Concern</h2>
+    {{#if areasOfConcern.length}}
+      <ul>
+      {{#each areasOfConcern}}
+        <li><span class="tag">{{component}}</span> {{rationale}}</li>
+      {{/each}}
+      </ul>
+    {{else}}
+      <div class="muted">No major concerns detected based on thresholds.</div>
+    {{/if}}
+  </div>
+
+  <div class="card">
+    <h2>4) Possible Root Causes per Component</h2>
+    {{#each rootCausePerComponent}}
+      <div style="margin-bottom:10px">
+        <div class="tag">{{component}}</div>
+        {{#if rootCauses.length}}
+          {{#each rootCauses}}
+            <span class="chip">{{this.key}} × {{this.value}}</span>
+          {{/each}}
+        {{else}}
+          <span class="muted">No explicit root-cause tags observed.</span>
+        {{/if}}
+      </div>
+    {{/each}}
+  </div>
+
+  <div class="card">
+    <h2>5) Improvement Areas</h2>
+    {{#each improvements}}
+      <div style="margin-bottom:10px">
+        <div class="tag">{{component}}</div>
+        <ul>
+          {{#each recommendations}}<li>{{this}}</li>{{/each}}
+        </ul>
+      </div>
+    {{/each}}
+  </div>
+
+  <div class="card">
+    <h2>NLP Highlights: Frequent Keywords</h2>
+    {{#if keywords.length}}
+      {{#each keywords}}<span class="chip">{{this}}</span>{{/each}}
+    {{else}}
+      <div class="muted">NLP disabled or no keywords extracted.</div>
+    {{/if}}
+  </div>
+
+</div>
+<footer>
+  Built with Handlebars + Spark NLP (YAKE keyword extraction)
+</footer>
+</body>
+</html>

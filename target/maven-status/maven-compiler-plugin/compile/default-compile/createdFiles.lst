@@ -1,0 +1,17 @@
+com\atomiq\exec\model\CucumberProject$Feature.class
+com\atomiq\exec\report\ReportGenerator.class
+com\atomiq\exec\App$1.class
+com\atomiq\exec\model\CucumberProject$Scenario.class
+com\atomiq\exec\model\ReportModel$SectionCoverage.class
+com\atomiq\exec\nlp\NlpAnalyzer.class
+com\atomiq\exec\model\ReportModel$SectionRootCause.class
+com\atomiq\exec\model\ReportModel.class
+com\atomiq\exec\model\Aggregates$ComponentStats.class
+com\atomiq\exec\model\ReportModel$SectionDefectDensity.class
+com\atomiq\exec\model\ReportModel$SectionConcern.class
+com\atomiq\exec\model\CucumberProject.class
+com\atomiq\exec\nlp\NlpAnalyzer$Analysis.class
+com\atomiq\exec\model\CucumberProject$Step.class
+com\atomiq\exec\App.class
+com\atomiq\exec\model\Aggregates.class
+com\atomiq\exec\model\ReportModel$SectionImprovement.class

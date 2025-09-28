@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Executive Test Report</title>
+  <style>
+    body { font-family: Inter, Arial, sans-serif; margin: 0; padding: 0; background: #0f172a; color: #e2e8f0; }
+    header { padding: 24px; background: linear-gradient(90deg,#1e293b,#0ea5e9); }
+    h1 { margin: 0; font-size: 28px; }
+    .container { padding: 24px; }
+    .card { background: #111827; border: 1px solid #334155; border-radius: 16px; padding: 20px; margin-bottom: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(280px,1fr)); gap: 16px; }
+    .kpi { font-size: 32px; font-weight: 700; }
+    .muted { color: #94a3b8; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px; border-bottom: 1px solid #283446; text-align: left; }
+    th { color: #93c5fd; }
+    .tag { display: inline-block; padding: 4px 8px; background: #0ea5e9; color: #00111f; border-radius: 999px; margin: 2px 6px 2px 0; font-weight: 700; }
+    .chip { display:inline-block; padding: 3px 8px; background:#1f2937; border:1px solid #334155; border-radius:999px; margin:2px 6px 2px 0; }
+    .ok { color:#34d399; } .bad { color:#f87171; }
+    footer { text-align:center; padding: 24px; color:#64748b; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Executive Test Report</h1>
+  <div class="muted">Generated at Sun Sep 28 11:37:02 EDT 2025</div>
+</header>
+<div class="container">
+
+  <div class="grid">
+    <div class="card">
+      <div class="muted">Total Scenarios</div>
+      <div class="kpi">23</div>
+    </div>
+    <div class="card">
+      <div class="muted">Total Failed</div>
+      <div class="kpi bad">8</div>
+    </div>
+    <div class="card">
+      <div class="muted">Overall Failure Rate</div>
+      <div class="kpi">34.78</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1) Test Coverage Highlights</h2>
+    <table>
+      <thead><tr><th>Component</th><th>Scenarios</th><th>% of Total</th></tr></thead>
+      <tbody>
+      
+      <tr><td>payments</td><td>3</td><td>13.04</td></tr>
+      
+      <tr><td>orders</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>search</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>users</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>reports</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>admin</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>performance</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>Login</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>notifications</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>inventory</td><td>2</td><td>8.7</td></tr>
+      
+      <tr><td>api</td><td>2</td><td>8.7</td></tr>
+      
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>2) Defect Density / Clusters</h2>
+    <table>
+      <thead><tr><th>Component</th><th>Failed</th><th>Failure Rate</th></tr></thead>
+      <tbody>
+      
+      <tr><td>payments</td><td class="bad">2</td><td>66.67</td></tr>
+      
+      <tr><td>orders</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>search</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>users</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>reports</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>admin</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>performance</td><td class="bad">1</td><td>50.0</td></tr>
+      
+      <tr><td>Login</td><td class="ok">0</td><td>0.0</td></tr>
+      
+      <tr><td>notifications</td><td class="ok">0</td><td>0.0</td></tr>
+      
+      <tr><td>inventory</td><td class="ok">0</td><td>0.0</td></tr>
+      
+      <tr><td>api</td><td class="ok">0</td><td>0.0</td></tr>
+      
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>3) Areas of Concern</h2>
+    
+      <ul>
+      
+        <li><span class="tag">payments</span> High failure rate (67%) and/or slow avg step time (546 ms)</li>
+      
+        <li><span class="tag">orders</span> High failure rate (50%) and/or slow avg step time (357 ms)</li>
+      
+        <li><span class="tag">search</span> High failure rate (50%) and/or slow avg step time (300 ms)</li>
+      
+        <li><span class="tag">users</span> High failure rate (50%) and/or slow avg step time (292 ms)</li>
+      
+        <li><span class="tag">reports</span> High failure rate (50%) and/or slow avg step time (380 ms)</li>
+      
+        <li><span class="tag">admin</span> High failure rate (50%) and/or slow avg step time (278 ms)</li>
+      
+        <li><span class="tag">performance</span> High failure rate (50%) and/or slow avg step time (300 ms)</li>
+      
+      </ul>
+    
+  </div>
+
+  <div class="card">
+    <h2>4) Possible Root Causes per Component</h2>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">payments</div>
+        
+          
+            <span class="chip">BusinessRuleMismatch × 1</span>
+          
+            <span class="chip">TransientInfra × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">orders</div>
+        
+          
+            <span class="chip">Authorization × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">search</div>
+        
+          
+            <span class="chip">DataSyncLag × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">users</div>
+        
+          
+            <span class="chip">Validation × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">reports</div>
+        
+          
+            <span class="chip">DatabaseTimeout × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">admin</div>
+        
+          
+            <span class="chip">NullPointer × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">performance</div>
+        
+          
+            <span class="chip">IndexInefficientQuery × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">Login</div>
+        
+          <span class="muted">No explicit root-cause tags observed.</span>
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">notifications</div>
+        
+          
+            <span class="chip">ThirdPartyOutage × 1</span>
+          
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">inventory</div>
+        
+          <span class="muted">No explicit root-cause tags observed.</span>
+        
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">api</div>
+        
+          <span class="muted">No explicit root-cause tags observed.</span>
+        
+      </div>
+    
+  </div>
+
+  <div class="card">
+    <h2>5) Improvement Areas</h2>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">payments</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">orders</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">search</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">users</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li><li>Tighten input validation and add field-level tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">reports</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li><li>Introduce timeouts, retries, and observability for dependencies.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">admin</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">performance</div>
+        <ul>
+          <li>Increase negative-path test depth and add contract tests.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">Login</div>
+        <ul>
+          <li>Maintain coverage; add canary tests and SLIs/SLOs.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">notifications</div>
+        <ul>
+          <li>Maintain coverage; add canary tests and SLIs/SLOs.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">inventory</div>
+        <ul>
+          <li>Maintain coverage; add canary tests and SLIs/SLOs.</li>
+        </ul>
+      </div>
+    
+      <div style="margin-bottom:10px">
+        <div class="tag">api</div>
+        <ul>
+          <li>Maintain coverage; add canary tests and SLIs/SLOs.</li>
+        </ul>
+      </div>
+    
+  </div>
+
+  <div class="card">
+    <h2>NLP Highlights: Frequent Keywords</h2>
+    
+      <span class="chip">arg0</span><span class="chip">arg1</span><span class="chip">java</span><span class="chip">arg2</span><span class="chip">util</span><span class="chip">java util</span><span class="chip">lang</span><span class="chip">java lang</span><span class="chip">wait</span><span class="chip">arg3</span><span class="chip">tostring</span><span class="chip">hashcode</span><span class="chip">equals</span><span class="chip">class</span><span class="chip">lang class</span><span class="chip">concurrent</span><span class="chip">getclass</span><span class="chip">notifyall</span><span class="chip">notify</span><span class="chip">util concurrent</span><span class="chip">get</span><span class="chip">arg4</span><span class="chip">jdk</span><span class="chip">internal</span><span class="chip">invoke</span><span class="chip">jdk internal</span><span class="chip">function</span><span class="chip">put</span><span class="chip">lang invoke</span><span class="chip">util function</span>
+    
+  </div>
+
+</div>
+<footer>
+  Built with Handlebars + Spark NLP (YAKE keyword extraction)
+</footer>
+</body>
+</html>

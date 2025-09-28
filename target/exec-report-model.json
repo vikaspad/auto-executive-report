@@ -1,0 +1,315 @@
+{
+  "generatedAt": "Sun Sep 28 11:37:02 EDT 2025",
+  "totalScenarios": 23,
+  "totalFailed": 8,
+  "overallFailureRate": 34.78,
+  "coverage": [
+    {
+      "component": "payments",
+      "scenarios": 3,
+      "percentOfTotal": 13.04
+    },
+    {
+      "component": "orders",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "search",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "users",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "reports",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "admin",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "performance",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "Login",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "notifications",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "inventory",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    },
+    {
+      "component": "api",
+      "scenarios": 2,
+      "percentOfTotal": 8.7
+    }
+  ],
+  "defectDensity": [
+    {
+      "component": "payments",
+      "failed": 2,
+      "failureRate": 66.67
+    },
+    {
+      "component": "orders",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "search",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "users",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "reports",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "admin",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "performance",
+      "failed": 1,
+      "failureRate": 50.0
+    },
+    {
+      "component": "Login",
+      "failed": 0,
+      "failureRate": 0.0
+    },
+    {
+      "component": "notifications",
+      "failed": 0,
+      "failureRate": 0.0
+    },
+    {
+      "component": "inventory",
+      "failed": 0,
+      "failureRate": 0.0
+    },
+    {
+      "component": "api",
+      "failed": 0,
+      "failureRate": 0.0
+    }
+  ],
+  "areasOfConcern": [
+    {
+      "component": "payments",
+      "rationale": "High failure rate (67%) and/or slow avg step time (546 ms)"
+    },
+    {
+      "component": "orders",
+      "rationale": "High failure rate (50%) and/or slow avg step time (357 ms)"
+    },
+    {
+      "component": "search",
+      "rationale": "High failure rate (50%) and/or slow avg step time (300 ms)"
+    },
+    {
+      "component": "users",
+      "rationale": "High failure rate (50%) and/or slow avg step time (292 ms)"
+    },
+    {
+      "component": "reports",
+      "rationale": "High failure rate (50%) and/or slow avg step time (380 ms)"
+    },
+    {
+      "component": "admin",
+      "rationale": "High failure rate (50%) and/or slow avg step time (278 ms)"
+    },
+    {
+      "component": "performance",
+      "rationale": "High failure rate (50%) and/or slow avg step time (300 ms)"
+    }
+  ],
+  "rootCausePerComponent": [
+    {
+      "component": "payments",
+      "rootCauses": [
+        {},
+        {}
+      ]
+    },
+    {
+      "component": "orders",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "search",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "users",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "reports",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "admin",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "performance",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "Login",
+      "rootCauses": []
+    },
+    {
+      "component": "notifications",
+      "rootCauses": [
+        {}
+      ]
+    },
+    {
+      "component": "inventory",
+      "rootCauses": []
+    },
+    {
+      "component": "api",
+      "rootCauses": []
+    }
+  ],
+  "improvements": [
+    {
+      "component": "payments",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests."
+      ]
+    },
+    {
+      "component": "orders",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests."
+      ]
+    },
+    {
+      "component": "search",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests."
+      ]
+    },
+    {
+      "component": "users",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests.",
+        "Tighten input validation and add field-level tests."
+      ]
+    },
+    {
+      "component": "reports",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests.",
+        "Introduce timeouts, retries, and observability for dependencies."
+      ]
+    },
+    {
+      "component": "admin",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests."
+      ]
+    },
+    {
+      "component": "performance",
+      "recommendations": [
+        "Increase negative-path test depth and add contract tests."
+      ]
+    },
+    {
+      "component": "Login",
+      "recommendations": [
+        "Maintain coverage; add canary tests and SLIs/SLOs."
+      ]
+    },
+    {
+      "component": "notifications",
+      "recommendations": [
+        "Maintain coverage; add canary tests and SLIs/SLOs."
+      ]
+    },
+    {
+      "component": "inventory",
+      "recommendations": [
+        "Maintain coverage; add canary tests and SLIs/SLOs."
+      ]
+    },
+    {
+      "component": "api",
+      "recommendations": [
+        "Maintain coverage; add canary tests and SLIs/SLOs."
+      ]
+    }
+  ],
+  "keywords": [
+    "arg0",
+    "arg1",
+    "java",
+    "arg2",
+    "util",
+    "java util",
+    "lang",
+    "java lang",
+    "wait",
+    "arg3",
+    "tostring",
+    "hashcode",
+    "equals",
+    "class",
+    "lang class",
+    "concurrent",
+    "getclass",
+    "notifyall",
+    "notify",
+    "util concurrent",
+    "get",
+    "arg4",
+    "jdk",
+    "internal",
+    "invoke",
+    "jdk internal",
+    "function",
+    "put",
+    "lang invoke",
+    "util function"
+  ]
+}
